@@ -1,11 +1,7 @@
 const FAQS = [
   {
-    question: 'When do I need to RSVP?',
-    answer: 'Please RSVP by the 20th of November 2026.',
-  },
-  {
     question: 'I have dietary requirements - what should I do?',
-    answer: 'Please let us know when you RSVP and we\'ll make sure you\'re catered for.',
+    answer: 'Please let Becky or Daniel know and we\'ll make sure you\'re catered for.',
   },
   {
     question: 'Will the wedding be outdoors or indoors?',
