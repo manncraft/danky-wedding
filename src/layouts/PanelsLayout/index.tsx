@@ -30,16 +30,12 @@ const PANELS: Panel[] = [
 
 const SECTION_IDS = ['panel-hero', ...PANELS.map((panel) => `panel-${panel.id}`)]
 
-interface PanelsLayoutProps {
-  onRsvpClick: () => void
-}
-
-export default function PanelsLayout({ onRsvpClick }: PanelsLayoutProps) {
+export default function PanelsLayout() {
   return (
     <div className="panels-wrapper">
       <div id="panel-hero" className="relative panels-card panels-card--dark">
         <div className="w-full h-full lg:max-w-5xl lg:mx-auto flex flex-col justify-center">
-          <Hero onRsvpClick={onRsvpClick} />
+          <Hero />
         </div>
       </div>
       {PANELS.map((panel, index) => {
