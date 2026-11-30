@@ -51,14 +51,14 @@ function downloadIcs(): void {
   URL.revokeObjectURL(url)
 }
 
-export default function AddToCalendar() {
+export default function AddToCalendar({ variant = 'light' }: { variant?: 'light' | 'dark' }) {
   const [open, setOpen] = useState(false)
 
   return (
     <>
       <button
         onClick={() => setOpen(true)}
-        className="btn-light inline-flex items-center justify-center px-4 py-1.5 text-sm rounded"
+        className={`${variant === 'dark' ? 'btn-dark px-6 py-2' : 'btn-light px-4 py-1.5'} inline-flex items-center justify-center text-sm rounded`}
       >
         Add to Calendar
       </button>
